@@ -1,0 +1,297 @@
+{
+  "config": {
+    "configFile": "C:\\PWTypeScriptCourse\\playwright.config.ts",
+    "rootDir": "C:/PWTypeScriptCourse/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 3600000,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 3
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/PWTypeScriptCourse/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 3
+        },
+        "id": "Google Chrome",
+        "name": "Google Chrome",
+        "testDir": "C:/PWTypeScriptCourse/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "my-html-report"
+        }
+      ],
+      [
+        "C:\\PWTypeScriptCourse\\node_modules\\allure-playwright\\dist\\cjs\\index.js",
+        null
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "my-json-report.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "my-junit-report.xml"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.1",
+    "workers": 4,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "Chapter01\\04_Codegen_Test.spec.ts",
+      "file": "Chapter01/04_Codegen_Test.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Codegen Testcase",
+          "ok": true,
+          "tags": [
+            "PlaywrightWithJenkins"
+          ],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Google Chrome",
+              "projectName": "Google Chrome",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12764,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-03-20T17:04:19.652Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\PWTypeScriptCourse\\test-results\\Chapter01-04_Codegen_Test-Codegen-Testcase-Google-Chrome\\test-finished-1.png"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\PWTypeScriptCourse\\test-results\\Chapter01-04_Codegen_Test-Codegen-Testcase-Google-Chrome\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "862dabe61a597ca2ac1a-d990c8ff05b61c1c4832",
+          "file": "Chapter01/04_Codegen_Test.spec.ts",
+          "line": 6,
+          "column": 5
+        },
+        {
+          "title": "Test 2 will fail",
+          "ok": false,
+          "tags": [
+            "PlaywrightWithJenkins"
+          ],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Google Chrome",
+              "projectName": "Google Chrome",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "failed",
+                  "duration": 8678,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n    at C:\\PWTypeScriptCourse\\tests\\Chapter01\\04_Codegen_Test.spec.ts:20:16",
+                    "location": {
+                      "file": "C:\\PWTypeScriptCourse\\tests\\Chapter01\\04_Codegen_Test.spec.ts",
+                      "column": 16,
+                      "line": 20
+                    },
+                    "snippet": "\u001b[0m \u001b[90m 18 |\u001b[39m test(\u001b[32m'Test 2 will fail'\u001b[39m\u001b[33m,\u001b[39m { tag\u001b[33m:\u001b[39m [\u001b[32m'@PlaywrightWithJenkins'\u001b[39m] }\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 19 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://www.youtube.com/@testerstalk'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m   expect(\u001b[36mtrue\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\PWTypeScriptCourse\\tests\\Chapter01\\04_Codegen_Test.spec.ts",
+                        "column": 16,
+                        "line": 20
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32mfalse\u001b[39m\nReceived: \u001b[31mtrue\u001b[39m\n\n\u001b[0m \u001b[90m 18 |\u001b[39m test(\u001b[32m'Test 2 will fail'\u001b[39m\u001b[33m,\u001b[39m { tag\u001b[33m:\u001b[39m [\u001b[32m'@PlaywrightWithJenkins'\u001b[39m] }\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n \u001b[90m 19 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'https://www.youtube.com/@testerstalk'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 20 |\u001b[39m   expect(\u001b[36mtrue\u001b[39m)\u001b[33m.\u001b[39mtoBe(\u001b[36mfalse\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 21 |\u001b[39m })\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at C:\\PWTypeScriptCourse\\tests\\Chapter01\\04_Codegen_Test.spec.ts:20:16\u001b[22m"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-03-20T17:04:19.625Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\PWTypeScriptCourse\\test-results\\Chapter01-04_Codegen_Test-Test-2-will-fail-Google-Chrome\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\PWTypeScriptCourse\\test-results\\Chapter01-04_Codegen_Test-Test-2-will-fail-Google-Chrome\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\PWTypeScriptCourse\\test-results\\Chapter01-04_Codegen_Test-Test-2-will-fail-Google-Chrome\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\PWTypeScriptCourse\\tests\\Chapter01\\04_Codegen_Test.spec.ts",
+                    "column": 16,
+                    "line": 20
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "862dabe61a597ca2ac1a-b8e1a63c205d89583e12",
+          "file": "Chapter01/04_Codegen_Test.spec.ts",
+          "line": 18,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "Chapter06\\09_DELETE_API_Request.spec.ts",
+      "file": "Chapter06/09_DELETE_API_Request.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "Create DELETE API Request in Playwright",
+          "ok": true,
+          "tags": [
+            "PlaywrightWithJenkins"
+          ],
+          "tests": [
+            {
+              "timeout": 120000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "Google Chrome",
+              "projectName": "Google Chrome",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 641,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "------------------------------------------------------------\n"
+                    },
+                    {
+                      "text": "Response Body from POST API: {\n  \"bookingid\": 1847,\n  \"booking\": {\n    \"firstname\": \"Al\",\n    \"lastname\": \"Legros\",\n    \"totalprice\": 2396,\n    \"depositpaid\": true,\n    \"bookingdates\": {\n      \"checkin\": \"2025-01-01\",\n      \"checkout\": \"2025-01-05\"\n    },\n    \"additionalneeds\": \"Dinner\"\n  }\n}\n"
+                    },
+                    {
+                      "text": "Booking ID : 1847\n"
+                    },
+                    {
+                      "text": "Response Body from Query GET API: {\n  \"firstname\": \"Al\",\n  \"lastname\": \"Legros\",\n  \"totalprice\": 2396,\n  \"depositpaid\": true,\n  \"bookingdates\": {\n    \"checkin\": \"2025-01-01\",\n    \"checkout\": \"2025-01-05\"\n  },\n  \"additionalneeds\": \"Dinner\"\n}\n"
+                    },
+                    {
+                      "text": "------------------------------------------------------------\n"
+                    },
+                    {
+                      "text": "Token : e615ef9a0d368bb\n"
+                    },
+                    {
+                      "text": "------------------------------------------------------------\n"
+                    },
+                    {
+                      "text": "UPDATE API Response after update: {\n  \"firstname\": \"Eugene\",\n  \"lastname\": \"Legros\",\n  \"totalprice\": 2396,\n  \"depositpaid\": true,\n  \"bookingdates\": {\n    \"checkin\": \"2025-01-01\",\n    \"checkout\": \"2025-01-05\"\n  },\n  \"additionalneeds\": \"super bowls\"\n}\n"
+                    },
+                    {
+                      "text": "DELETE API Response body after delete: Created\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-03-20T17:04:20.806Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\PWTypeScriptCourse\\test-results\\Chapter06-09_DELETE_API_Re-71525-E-API-Request-in-Playwright-Google-Chrome\\trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6271a63283d771364880-47c9a14c352293f1f478",
+          "file": "Chapter06/09_DELETE_API_Request.spec.ts",
+          "line": 17,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-20T17:04:17.106Z",
+    "duration": 16885.840999999997,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
